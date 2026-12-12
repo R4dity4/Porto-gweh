@@ -18,3 +18,13 @@ mobileLinks.forEach(function (link) {
 // =========================================================
 // Tulis kode JavaScript tambahan kamu di bawah baris ini
 // =========================================================
+
+// Tahun footer mengikuti tahun saat halaman dibuka.
+const year = document.getElementById("year");
+year.textContent = new Date().getFullYear();
+
+// Sapaan singkat saat tombol di area Hero ditekan.
+const greetBtn = document.getElementById("greetBtn");
+greetBtn.addEventListener("click", function () {
+  alert("Halo, terima kasih sudah mampir. Semoga harimu menyenangkan!");
+});

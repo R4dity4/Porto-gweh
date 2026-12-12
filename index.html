@@ -18,19 +18,19 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<!-- TIPS KREASI: Ganti bg-white dan text-gray-800 sesuai tema warna favoritmu -->
+<!-- TIPS KREASI: Gunakan stone sebagai netral dan emerald sebagai aksen utama agar tampilan tetap tenang dan fokus. -->
 
-<body class="bg-white text-gray-800">
+<body class="bg-stone-50 text-stone-900">
 
   <!-- ==================== 1. NAVBAR ==================== -->
-  <header class="sticky top-0 z-50 bg-white border-b border-gray-300">
+  <header class="sticky top-0 z-50 bg-stone-50 border-b border-stone-300">
     <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
 
       <!-- Nama / Logo -->
-      <a href="#home" class="font-bold text-lg">Radit</a>
+      <a href="#home" class="font-bold text-lg hover:text-emerald-700">Radit</a>
 
       <!-- Menu Navbar Mode Desktop -->
-      <nav class="hidden md:flex gap-6 text-sm">
+      <nav class="hidden md:flex gap-6 text-sm text-stone-700">
         <a href="#about" class="hover:underline">Tentang</a>
         <a href="#experience" class="hover:underline">Pengalaman</a>
         <a href="#skills" class="hover:underline">Skills</a>
@@ -39,14 +39,14 @@
       </nav>
 
       <!-- Tombol Menu Navbar Mobile -->
-      <button id="menuBtn" class="md:hidden border border-gray-400 px-3 py-1 rounded text-sm">
+      <button id="menuBtn" class="md:hidden border border-stone-400 px-3 py-1 rounded text-sm">
         ☰ Menu
       </button>
     </div>
 
     <!-- Menu Navigasi Mobile (Muncul melayang di depan konten saat tombol diklik) -->
     <nav id="mobileMenu"
-      class="hidden md:hidden absolute top-full left-0 w-full z-50 bg-gray-50 border-y border-gray-300 shadow-md px-4 py-3 space-y-2 text-sm">
+      class="hidden md:hidden absolute top-full left-0 w-full z-50 bg-stone-100 border-y border-stone-300 shadow-md px-4 py-3 space-y-2 text-sm">
       <a href="#about" class="block py-1">Tentang</a>
       <a href="#experience" class="block py-1">Pengalaman</a>
       <a href="#skills" class="block py-1">Skills</a>
@@ -62,26 +62,27 @@
 
       <!-- Teks Perkenalan -->
       <div>
-        <p class="text-sm text-gray-500 mb-2">Halo, perkenalkan saya</p>
+        <p class="text-sm text-stone-600 mb-2">Halo, perkenalkan saya</p>
         <h1 class="text-3xl md:text-4xl font-bold mb-3">Raditya Muhammad Hisyam</h1>
-        <p class="text-gray-600 mb-6">
+        <p class="text-stone-700 mb-6">
           Saya merupakan mahasiswa Program Studi Teknik Informatika, Jurusan Teknik Elektro, Politeknik Negeri Semarang. Saya memiliki ketertarikan pada bidang teknologi informasi, khususnya pemrograman dan keamanan siber. Saya termasuk pribadi yang cenderung pendiam, fokus, serta memiliki semangat untuk mempelajari hal-hal baru dan mengembangkan kemampuan diri.
         </p>
 
-        <!-- Tombol Aksi (TIPS: Ganti bg-gray-800 ke warna favoritmu, misal bg-blue-600) -->
+        <!-- Tombol utama memakai aksen emerald; tombol lain tetap netral. -->
         <div class="flex flex-wrap gap-3">
-          <a href="#projects" class="bg-gray-800 text-white px-4 py-2 rounded text-sm">
+          <a href="#projects" class="bg-emerald-700 text-white px-4 py-2 rounded text-sm hover:bg-emerald-800 transition-colors duration-200">
             Lihat Project
           </a>
           <a href="assets/ANGGAP AJA CV DULU.pdf" target="_blank" rel="noopener noreferrer"
-            class="border border-gray-400 px-4 py-2 rounded text-sm">
+            class="border border-stone-400 px-4 py-2 rounded text-sm hover:border-emerald-700 hover:text-emerald-800 transition-colors duration-200">
             Buka CV
           </a>
+          <button id="greetBtn" type="button" class="border border-stone-400 px-4 py-2 rounded text-sm hover:border-emerald-700 hover:text-emerald-800 transition-colors duration-200">Sapa Saya</button>
         </div>
       </div>
 
       <!-- Contoh Implementasi Foto Profil (Ganti file profil.jpeg di folder assets dengan fotomu) -->
-      <div class="w-56 sm:w-64 md:w-72 aspect-square mx-auto bg-gray-100 rounded-2xl overflow-hidden flex items-center justify-center">
+      <div class="w-56 sm:w-64 md:w-72 aspect-square mx-auto bg-stone-200 rounded-2xl overflow-hidden flex items-center justify-center">
         <img src="assets/Photo profile.jpeg" alt="Foto Profil" class="w-full h-full object-cover">
       </div>
 
@@ -89,10 +90,10 @@
 
 
     <!-- ==================== 3. TENTANG SAYA (ABOUT) ==================== -->
-    <section id="about" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
+    <section id="about" class="bg-stone-100 border-y border-stone-200 py-14 px-4">
       <div class="max-w-3xl mx-auto text-center">
         <h2 class="text-2xl font-bold mb-4">Tentang Saya</h2>
-        <p class="text-gray-600 leading-relaxed">
+        <p class="text-stone-700 leading-relaxed">
         <!-- Pengalaman Pendidikan, Organisasi, dan Kegiatan<br>
           1. SMK Texmaco Semarang (2022–2025) – Jurusan Rekayasa Perangkat Lunak (RPL). <br>
           2. PKL DISKOMINFO Kota Semarang (2025) – Terlibat dalam kegiatan pengembangan frontend website dan pembuatan media publikasi digital. <br>
@@ -120,50 +121,46 @@
       <div class="space-y-4">
         <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag div -->
         <!-- Item 1 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">2022 - 2025</p>
+        <div class="border border-stone-300 rounded-lg p-4 bg-stone-50">
+          <p class="text-xs text-stone-600">2022 - 2025</p>
           <h3 class="font-semibold text-lg">SMK Texmaco Semarang</h3>
-          <p class="text-sm text-gray-600 mt-1">Jurusan Rekayasa Perangkat Lunak (RPL)</p>
+          <p class="text-sm text-stone-700 mt-1">Jurusan Rekayasa Perangkat Lunak (RPL)</p>
         </div>
 
         <!-- Item 2 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">2025 - 2026</p>
+        <div class="border border-stone-300 rounded-lg p-4 bg-stone-50">
+          <p class="text-xs text-stone-600">2025 - 2026</p>
           <h3 class="font-semibold text-lg">PKL DISKOMINFO Kota Semarang</h3>
-          <p class="text-sm text-gray-600 mt-1">Terlibat dalam kegiatan pengembangan frontend website dan pembuatan media publikasi digital.</p>
+          <p class="text-sm text-stone-700 mt-1">Terlibat dalam kegiatan pengembangan frontend website dan pembuatan media publikasi digital.</p>
         </div>
 
         <!-- Item 3 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">2026 - Sekarang</p>
+        <div class="border border-stone-300 rounded-lg p-4 bg-stone-50">
+          <p class="text-xs text-stone-600">2026 - Sekarang</p>
           <h3 class="font-semibold text-lg">Politeknik Negeri Semarang</h3>
-          <p class="text-sm text-gray-600 mt-1">Mahasiswa Program Studi Teknik Informatika, Jurusan Teknik Elektro.</p>
+          <p class="text-sm text-stone-700 mt-1">Mahasiswa Program Studi Teknik Informatika, Jurusan Teknik Elektro.</p>
         </div>
       </div>
     </section>
 
 
     <!-- ==================== 5. SKILLS ==================== -->
-    <section id="skills" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
+    <section id="skills" class="bg-stone-100 border-y border-stone-200 py-14 px-4">
       <div class="max-w-3xl mx-auto text-center">
         <h2 class="text-2xl font-bold mb-6">Skills</h2>
 
-        <!-- Daftar Badge Skill (copy-paste tag span untuk menambah skill) -->
+        <!-- Badge dikelompokkan dengan warna senada agar mudah dipindai. -->
         <div class="flex flex-wrap justify-center gap-3">
-          <span>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">PHP</span>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">C (Dasar)</span>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">HTML</span>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">CSS</span>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">Bootstrap</span>
-            <br><br>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">Laravel</span>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">MySQL</span>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">PostgreSQL (Dasar)</span>
-            <br><br>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">Visual Studio Code</span>
-            <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">Git</span>
-          </span>
+          <span class="bg-emerald-100 text-emerald-900 px-3 py-1 rounded-full text-sm">PHP</span>
+          <span class="bg-emerald-100 text-emerald-900 px-3 py-1 rounded-full text-sm">C (Dasar)</span>
+          <span class="bg-teal-100 text-teal-900 px-3 py-1 rounded-full text-sm">HTML</span>
+          <span class="bg-teal-100 text-teal-900 px-3 py-1 rounded-full text-sm">CSS</span>
+          <span class="bg-teal-100 text-teal-900 px-3 py-1 rounded-full text-sm">Bootstrap</span>
+          <span class="bg-teal-100 text-teal-900 px-3 py-1 rounded-full text-sm">Laravel</span>
+          <span class="bg-amber-100 text-amber-900 px-3 py-1 rounded-full text-sm">MySQL</span>
+          <span class="bg-amber-100 text-amber-900 px-3 py-1 rounded-full text-sm">PostgreSQL (Dasar)</span>
+          <span class="bg-stone-200 text-stone-900 px-3 py-1 rounded-full text-sm">Visual Studio Code</span>
+          <span class="bg-stone-200 text-stone-900 px-3 py-1 rounded-full text-sm">Git</span>
         </div>
       </div>
     </section>
@@ -176,32 +173,32 @@
       <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
         <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag article -->
         <!-- Card Project 1 (Contoh sudah memakai tag img dari folder assets) -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div class="aspect-square bg-gray-100 border border-gray-200 rounded-lg mb-3 overflow-hidden">
+        <article class="border border-stone-300 rounded-xl p-4 bg-stone-50 transition duration-300 hover:shadow-md hover:-translate-y-1">
+          <div class="aspect-square bg-stone-200 border border-stone-300 rounded-lg mb-3 overflow-hidden">
             <img src="assets/Project1.png" alt="Gambar Project 1" class="w-full h-full object-cover">
           </div>
           <h3 class="font-semibold text-base mb-1">Website Hotel</h3>
-          <p class="text-sm text-gray-600">Website itulah</p>
+          <p class="text-sm text-stone-700">Website itulah</p>
         </article>
 
         <!-- Card Project 2 -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
+        <article class="border border-stone-300 rounded-xl p-4 bg-stone-50 transition duration-300 hover:shadow-md hover:-translate-y-1">
           <div
-            class="aspect-square bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
+            class="aspect-square bg-stone-200 border border-dashed border-stone-300 rounded-lg mb-3 flex items-center justify-center text-stone-600 text-xs">
             [ Gambar Project 2 ]
           </div>
           <h3 class="font-semibold text-base mb-1">Aplikasi Manajemen Toko</h3>
-          <p class="text-sm text-gray-600">Aplikasi untuk mengelola aktivitas toko secara efisien. (gambarnya nyusul)</p>
+          <p class="text-sm text-stone-700">Aplikasi untuk mengelola aktivitas toko secara efisien. (gambarnya nyusul)</p>
         </article>
 
         <!-- Card Project 3 -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
+        <article class="border border-stone-300 rounded-xl p-4 bg-stone-50 transition duration-300 hover:shadow-md hover:-translate-y-1">
           <div
-            class="aspect-square bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
+            class="aspect-square bg-stone-200 border border-dashed border-stone-300 rounded-lg mb-3 flex items-center justify-center text-stone-600 text-xs">
             <img src="assets/Project.jpeg" alt="Gambar Project 1" class="w-full h-full object-cover">
           </div>
           <h3 class="font-semibold text-base mb-1">Coming Soon</h3>
-          <p class="text-sm text-gray-600">Coming Soon...</p>
+          <p class="text-sm text-stone-700">Coming Soon...</p>
         </article>
 
       </div>
@@ -210,20 +207,20 @@
 
 
   <!-- ==================== 7. KONTAK & FOOTER ==================== -->
-  <footer id="contact" class="bg-gray-100 border-t border-gray-300 py-10 px-4 text-center">
+  <footer id="contact" class="bg-stone-100 border-t border-stone-300 py-10 px-4 text-center">
     <div class="max-w-3xl mx-auto">
       <h2 class="text-xl font-bold mb-2">Kontak Saya</h2>
-      <p class="text-sm text-gray-600 mb-5"><b><i>Gausah Dihubungin plis</i></b></p>
+      <p class="text-sm text-stone-700 mb-5"><b><i>Gausah Dihubungin plis</i></b></p>
 
       <!-- Link Sosial Media / Kontak -->
-      <div class="flex flex-wrap justify-center gap-6 text-sm font-semibold mb-6">
+      <div class="flex flex-wrap justify-center gap-6 text-sm font-semibold mb-6 text-stone-800">
         <a href="mailto:mhisyamraditya2@gmail.com" class="hover:underline">Email</a>
         <a href="https://wa.me/089518623674" target="_blank" class="hover:underline">WhatsApp</a>
         <a href="https://instagram.com/raditmhis" target="_blank" class="hover:underline">Instagram</a>
         <a href="https://github.com/R4dity4" target="_blank" class="hover:underline">GitHub</a>
       </div>
 
-      <p class="text-xs text-gray-500">
+      <p class="text-xs text-stone-600">
         © <span id="year">2025</span> Raditya Muhammad Hisyam. Dibuat pada Training Basic Software PCC.
       </p>
     </div>
